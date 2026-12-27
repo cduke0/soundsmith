@@ -1,0 +1,77 @@
+update.rpf 2014193664
+WEAPON_APPISTOL | weapons:1f1a7204 sht_bullpup:0f0651da |  | 1 at once plays at end
+WEAPON_CERAMICPISTOL | weapons:1f246c4e ptl_50cal:0ae503e5 |  | 1 at once
+WEAPON_COMBATPISTOL | weapons:1e5a3aed ptl_combat:160daa81 |  | 1 at once
+WEAPON_DOUBLEACTION |  |  | 0 at once
+WEAPON_FLAREGUN | weapons:0f4dfcd5 ptl_pistol:108fbf4a |  | 2 at once
+WEAPON_HEAVYPISTOL | weapons:1f246c4e ptl_50cal:0ae503e5 |  | 2 at once
+WEAPON_REVOLVER |  |  | 0 at once
+WEAPON_REVOLVER_MK2 |  |  | 0 at once
+WEAPON_MARKSMANPISTOL |  |  | 0 at once
+WEAPON_NAVYREVOLVER |  |  | 0 at once
+WEAPON_GADGETPISTOL |  |  | 0 at once
+WEAPON_PISTOL | weapons:0f4dfcd5 ptl_pistol:108fbf4a |  | 2 at once
+WEAPON_PISTOL50 | weapons:1f246c4e ptl_50cal:0ae503e5 |  | 1 at once
+WEAPON_PISTOL_MK2 | weapons:0f4dfcd5 ptl_pistol:108fbf4a |  | 2 at once
+WEAPON_SNSPISTOL | weapons:1f246c4e ptl_50cal:0ae503e5 |  | 1 at once
+WEAPON_SNSPISTOL_MK2 | weapons:1f246c4e ptl_50cal:0ae503e5 |  | 1 at once
+WEAPON_STUNGUN |  |  | 0 at once
+WEAPON_STUNGUN_MP |  |  | 0 at once
+WEAPON_RAYPISTOL |  |  | 0 at once
+WEAPON_VINTAGEPISTOL | weapons:1f1a7204 sht_bullpup:0f0651da |  | 1 at once
+WEAPON_PISTOLXM3 |  |  | 0 at once
+WEAPON_ASSAULTSMG | ptl_px4:138a0bba |  | 2 at once plays at end
+WEAPON_COMBATPDW |  |  | 0 at once
+WEAPON_MACHINEPISTOL | weapons:0f4dfcd5 ptl_pistol:108fbf4a |  | 1 at once plays at end
+WEAPON_MICROSMG | smg_micro:0460ec9e smg_micro:057cbf06 smg_micro:067b7add smg_micro:09094848 smg_micro:090c63aa smg_micro:114b56a1 smg_micro:1174c6bd smg_micro:19a8c4e4 smg_micro:1b0423f0 smg_micro:1ff635ba |  | 1 at once
+WEAPON_MINISMG | weapons:1e5a3aed ptl_px4:0a98ecbc |  | 1 at once plays at end
+WEAPON_SMG | weapons:0520a879 weapons:114d87bb weapons:1a3ada35 weapons:1acd6e96 weapons:1cc2171f smg_smg:02032920 smg_smg:0a09f24c smg_smg:0cf712ea smg_smg:0f09fba8 smg_smg:16dd937b smg_smg:16ef0ea5 smg_smg:1d37db35 |  | 1 at once
+WEAPON_SMG_MK2 | weapons:0520a879 weapons:114d87bb weapons:1a3ada35 weapons:1acd6e96 weapons:1cc2171f smg_smg:02032920 smg_smg:0a09f24c smg_smg:0cf712ea smg_smg:0f09fba8 smg_smg:16dd937b smg_smg:16ef0ea5 smg_smg:1d37db35 |  | 1 at once
+WEAPON_TECPISTOL |  |  | 0 at once
+WEAPON_ADVANCEDRIFLE | weapons:154a5a9e weapons:1d9d34fd weapons:1df3de82 weapons:1f6b3b82 mgn_sml_am83_verb:047845a3 mgn_sml_am83_verb:086b80cc mgn_sml_am83_verb:102d42eb mgn_sml_am83_verb:19582ca4 |  | 1 at once
+WEAPON_ASSAULTRIFLE | weapons:18595065 weapons:1e0651de mgn_sml_am83_verb:109d5009 mgn_sml_am83_verb:1d2ce7e9 |  | 1 at once plays at end
+WEAPON_ASSAULTRIFLE_MK2 | weapons:18595065 weapons:1e0651de mgn_sml_am83_verb:109d5009 mgn_sml_am83_verb:1d2ce7e9 |  | 1 at once plays at end
+WEAPON_BATTLERIFLE |  |  | 0 at once
+WEAPON_BULLPUPRIFLE | weapons:18595065 weapons:1e0651de mgn_sml_am83_verb:109d5009 mgn_sml_am83_verb:1d2ce7e9 |  | 2 at once plays at end
+WEAPON_BULLPUPRIFLE_MK2 | weapons:18595065 weapons:1e0651de mgn_sml_am83_verb:109d5009 mgn_sml_am83_verb:1d2ce7e9 |  | 2 at once plays at end
+WEAPON_CARBINERIFLE | weapons:032a2918 weapons:0f2bdc22 weapons:118d9a15 weapons:18aa5840 mgn_sml_am83_vera:0812b71b mgn_sml_am83_vera:090d8901 mgn_sml_am83_vera:0f8fad6c mgn_sml_am83_vera:14fa0cd2 mgn_sml_am83_vera:193840bb mgn_sml_am83_vera:1cba3715 |  | 1 at once
+WEAPON_CARBINERIFLE_MK2 | weapons:032a2918 weapons:0f2bdc22 weapons:118d9a15 weapons:18aa5840 mgn_sml_am83_vera:0812b71b mgn_sml_am83_vera:090d8901 mgn_sml_am83_vera:14fa0cd2 mgn_sml_am83_vera:1cba3715 |  | 1 at once
+WEAPON_COMPACTRIFLE | weapons:04298d0f weapons:094737c5 weapons:11d8b405 weapons:14efed91 mgn_sml_sc__l:065edd0f mgn_sml_sc__l:0e70821d mgn_sml_sc__l:0fa1e3fc mgn_sml_sc__l:173af234 |  | 1 at once plays at end
+WEAPON_STRICKLER |  |  | 0 at once
+WEAPON_HEAVYRIFLE |  |  | 0 at once
+WEAPON_MILITARYRIFLE |  |  | 0 at once
+WEAPON_TACTICALRIFLE |  |  | 0 at once
+WEAPON_SPECIALCARBINE | weapons:03ac9dbe weapons:0bf5021b weapons:12438373 weapons:163cb79f lmg_combat:0264eefc lmg_combat:1214fa44 lmg_combat:14eec8c9 lmg_combat:1ac580b3 |  | 1 at once
+WEAPON_SPECIALCARBINE_MK2 | weapons:03ac9dbe weapons:0bf5021b weapons:12438373 weapons:163cb79f lmg_combat:0264eefc lmg_combat:1214fa44 lmg_combat:14eec8c9 lmg_combat:1ac580b3 |  | 1 at once
+WEAPON_ASSAULTSHOTGUN | weapons:1dbcd289 sht_pump:13ae3e6a |  | 1 at once
+WEAPON_BULLPUPSHOTGUN | weapons:1f1a7204 sht_bullpup:0f0651da |  | 1 at once
+WEAPON_COMBATSHOTGUN |  |  | 0 at once
+WEAPON_DBSHOTGUN |  |  | 0 at once
+WEAPON_HEAVYSHOTGUN | weapons:02603040 sht_pump:12ed9155 |  | 1 at once
+WEAPON_PUMPSHOTGUN | weapons:02603040 sht_pump:12ed9155 |  | 1 at once
+WEAPON_PUMPSHOTGUN_MK2 | weapons:02603040 sht_pump:12ed9155 |  | 2 at once
+WEAPON_SAWNOFFSHOTGUN | weapons:02603040 sht_pump:12ed9155 |  | 1 at once
+WEAPON_AUTOSHOTGUN |  |  | 0 at once
+WEAPON_HEAVYSNIPER | weapons:089f76a1 snp_heavy:03392bec |  | 1 at once
+WEAPON_HEAVYSNIPER_MK2 | weapons:089f76a1 snp_heavy:03392bec |  | 2 at once
+WEAPON_MARKSMANRIFLE | weapons:1e0651de mgn_sml_am83_verb:1d2ce7e9 |  | 1 at once
+WEAPON_MARKSMANRIFLE_MK2 | weapons:1e0651de mgn_sml_am83_verb:1d2ce7e9 |  | 2 at once
+WEAPON_MUSKET | snp_rifle:01be5440 snp_rifle:1da38c08 |  | 1 at once
+WEAPON_PRECISIONRIFLE |  |  | 0 at once
+WEAPON_SNIPERRIFLE | snp_rifle:01be5440 snp_rifle:1da38c08 |  | 1 at once
+WEAPON_COMBATMG | weapons:03ac9dbe weapons:0bf5021b weapons:12438373 weapons:163cb79f lmg_combat:0264eefc lmg_combat:1214fa44 lmg_combat:14eec8c9 lmg_combat:1ac580b3 |  | 1 at once
+WEAPON_COMBATMG_MK2 | weapons:03ac9dbe weapons:0bf5021b weapons:12438373 weapons:163cb79f lmg_combat:0264eefc lmg_combat:1214fa44 lmg_combat:14eec8c9 lmg_combat:1ac580b3 |  | 1 at once
+WEAPON_GUSENBERG | weapons:18595065 weapons:1e0651de lmg_mg_player:0a6ff46b lmg_mg_player:1038f650 |  | 2 at once plays at end
+WEAPON_MG | weapons:18595065 weapons:1e0651de lmg_mg_player:0a6ff46b lmg_mg_player:1038f650 |  | 2 at once plays at end
+WEAPON_RAYCARBINE |  |  | 0 at once
+WEAPON_RAILGUNXM3 | weapons:0c7e5028 spl_railgun:1e4c73c6 |  | 1 at once
+WEAPON_EMPLAUNCHER |  |  | 0 at once
+WEAPON_COMPACTLAUNCHER |  |  | 0 at once
+WEAPON_FIREWORK | spl_tank_player:1091ae78 spl_tank_player:18187d88 |  | 1 at once
+WEAPON_GRENADELAUNCHER | weapons:19c2d15e spl_grenade_player:15f049c7 |  | 1 at once
+WEAPON_HOMINGLAUNCHER | spl_rpg_player:0e72d077 spl_rpg_player:19cea72f |  | 1 at once
+WEAPON_MINIGUN |  |  | 0 at once
+WEAPON_RPG | spl_rpg_player:0e72d077 spl_rpg_player:19cea72f |  | 1 at once
+WEAPON_RAILGUN | weapons:0c7e5028 spl_railgun:1e4c73c6 |  | 1 at once
+WEAPON_SNOWLAUNCHER |  |  | 0 at once
+WEAPON_RAYMINIGUN |  |  | 0 at once

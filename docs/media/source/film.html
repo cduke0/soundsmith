@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>The film</title>
+<style>
+  body { margin: 0; background: #101113; }
+  canvas { display: block; width: 1280px; height: 640px; }
+</style>
+<canvas></canvas>
+<script type="module">
+  try {
+    await import('./film.js');
+  } catch (e) {
+    window.failed = String(e.stack ?? e);
+    throw e;
+  }
+  // Opened by hand, it plays. `render.mjs` asks for one picture after the other instead.
+  if (!location.search.includes('still')) {
+    const start = performance.now();
+    const play = () => {
+      seek((performance.now() - start) / 1000, 4);
+      requestAnimationFrame(play);
+    };
+    play();
+  }
+</script>
+</html>

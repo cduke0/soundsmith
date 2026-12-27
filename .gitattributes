@@ -1,0 +1,26 @@
+# Text has the same line ends everywhere, also on Windows.
+* text=auto eol=lf
+
+# Sounds, pictures and films stay as they are, byte for byte.
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.opus binary
+*.flac binary
+*.m4a binary
+*.png binary
+*.jpg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.mp4 binary
+*.webm binary
+*.woff2 binary
+*.zip binary
+*.soundpack binary
+
+# Made by a program, so nobody has to read their changes.
+Cargo.lock linguist-generated
+app/ui/package-lock.json linguist-generated
+THIRD-PARTY.md linguist-generated
+THIRD-PARTY-LICENCES.txt linguist-generated

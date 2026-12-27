@@ -1,0 +1,16 @@
+[package]
+name = "gta-models"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+flate2 = "1"
+gta-archive = { path = "../gta-archive" }
+rage-formats = { version = "=0.5.2", default-features = false }
+roxmltree = "0.20"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

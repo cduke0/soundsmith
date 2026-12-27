@@ -1,0 +1,58 @@
+.app { height: 100%; display: flex; flex-direction: column; }
+
+.titlebar { height: 44px; flex: none; display: flex; align-items: center; gap: 6px; padding: 0 8px 0 14px; }
+.brand { display: flex; align-items: center; gap: 9px; margin-right: 18px; font-size: 14px; font-weight: 680; font-stretch: 114%; letter-spacing: -0.005em; }
+:root[data-theme='light'] .brand svg { padding: 4px; margin: -4px 0; border-radius: 6px; background: var(--screen); box-sizing: content-box; }
+.titlebar nav { display: flex; gap: 2px; }
+.titlebar nav button {
+  height: 30px; padding: 0 12px; border: 0; border-radius: var(--r); background: transparent; color: var(--ink-2); font-weight: 560; cursor: pointer; transition: color 120ms ease, background-color 120ms ease;
+}
+.titlebar nav button:hover { color: var(--ink); }
+.titlebar nav button[aria-current] { background: var(--deck); color: var(--ink); box-shadow: var(--edge); }
+.window-buttons { display: flex; align-self: stretch; margin: 0 -8px 0 8px; }
+.window-buttons button { width: 44px; border: 0; background: transparent; color: var(--ink-2); display: grid; place-items: center; }
+.window-buttons button:hover { background: var(--raised); color: var(--ink); }
+.window-buttons .close:hover { background: #c42b1c; color: #fff; }
+
+.page { flex: 1; min-height: 0; overflow: auto; margin: 0 8px; }
+.page.center { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; }
+
+.bottombar { height: 60px; flex: none; display: flex; align-items: center; gap: 14px; padding: 0 14px; }
+.pack-name { display: flex; align-items: center; gap: 2px; min-width: 0; max-width: 300px; }
+.pack-name .field { background: transparent; box-shadow: none; padding: 0 6px; margin-left: -6px; font-size: 14px; font-weight: 640; field-sizing: content; min-width: 60px; max-width: 240px; text-overflow: ellipsis; }
+.pack-name .field:hover { background: var(--deck); }
+.pack-name .field:focus { background: var(--deck); box-shadow: inset 0 0 0 2px var(--focus); }
+.lamp { width: 8px; height: 8px; border-radius: 50%; background: var(--ink-3); flex: none; }
+.lamp.good { background: var(--good); }
+.lamp.warn { background: var(--warn); }
+.space { width: 128px; border: 0; background: transparent; text-align: left; cursor: pointer; padding: 6px 8px; border-radius: var(--r); }
+.space:hover { background: var(--deck); }
+.space .bar { margin-top: 5px; background: var(--deck); }
+.space:hover .bar { background: var(--chassis); }
+
+.meter { width: 84px; height: 26px; border-radius: var(--r-s); background: var(--screen); flex: none; }
+
+.dropping { position: fixed; left: 50%; top: 56px; translate: -50% 0; z-index: 40; padding: 10px 16px; border-radius: 10px; background: var(--ink); color: var(--chassis); font-weight: 580; pointer-events: none; }
+.drop-on { outline: 2px solid var(--focus) !important; outline-offset: -2px; }
+.ghost { position: fixed; left: 0; top: 0; z-index: 70; pointer-events: none; padding: 6px 11px; border-radius: 8px; background: var(--ink); color: var(--chassis); font-weight: 600; box-shadow: 0 8px 22px rgb(0 0 0 / 0.4); max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+body.dragging, body.dragging * { cursor: grabbing !important; }
+
+.steps { display: grid; gap: 10px; margin: 18px 0 4px; }
+.steps li { display: flex; align-items: center; gap: 10px; color: var(--ink-3); }
+.steps li.now { color: var(--ink); font-weight: 560; }
+.steps li.done { color: var(--ink-2); }
+.steps svg { flex: none; }
+.notes { display: grid; gap: 8px; margin-top: 14px; max-height: 240px; overflow: auto; }
+.notes li { padding: 9px 12px; border-radius: var(--r); background: var(--chassis); color: var(--ink-2); user-select: text; }
+
+.welcome { flex: 1; display: grid; grid-template-columns: minmax(0, 520px); place-content: center; gap: 16px; padding: 24px; }
+.welcome h1 { font-size: 34px; }
+.found { display: grid; gap: 6px; margin-top: 6px; }
+.found button { display: flex; align-items: center; gap: 14px; width: 100%; padding: 13px 16px; border: 0; border-radius: var(--r-panel); background: var(--deck); box-shadow: var(--edge); text-align: left; cursor: pointer; transition: background-color 120ms ease; }
+.found button:hover:not(:disabled) { background: var(--raised); }
+.space.broken { display: flex; align-items: center; gap: 7px; width: auto; color: var(--bad); font-weight: 560; }
+.lamp.bad { background: var(--bad); }
+/* Lies over the title bar while a box is open. */
+.window-strip { position: fixed; inset: 0 0 auto; height: 44px; }
+.window-strip button { position: absolute; right: 88px; top: 0; width: 44px; height: 44px; padding: 0; border: 0; background: transparent; color: var(--ink-2); display: grid; place-items: center; }
+.window-strip button:hover { color: var(--ink); }

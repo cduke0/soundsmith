@@ -1,0 +1,96 @@
+/* ---- Checkbox ---- */
+.tick {
+  appearance: none; flex: none; width: 16px; height: 16px; margin: 0; border-radius: 4px; background: var(--chassis); box-shadow: inset 0 0 0 1.5px var(--rim); cursor: pointer;
+  display: grid; place-items: center; transition: background-color 120ms ease, box-shadow 120ms ease;
+}
+.tick::after { content: ''; width: 5px; height: 9px; margin-top: -2px; border: solid var(--chassis); border-width: 0 2px 2px 0; transform: rotate(45deg); opacity: 0; }
+.tick:checked, .tick:indeterminate { background: var(--ink); box-shadow: none; }
+.tick:checked::after { opacity: 1; }
+.tick:indeterminate::after { width: 8px; height: 2px; margin: 0; border: 0; background: var(--chassis); transform: none; opacity: 1; }
+.tick:disabled { opacity: 0.4; cursor: default; }
+
+/* ---- No clip yet ---- */
+.clip-start { display: grid; place-items: center; }
+.clip-start-in { width: min(720px, 100%); display: grid; gap: 18px; padding: 24px 0 40px; }
+.clip-start header p { margin-top: 6px; }
+.clip-idle { height: clamp(250px, 42vh, 330px); }
+.clip-idle-wave { position: absolute; inset: 22px 0 14px; }
+.clip-idle > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.clip-idle > svg path { stroke: var(--screen-line); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.clip-idle-in { position: absolute; inset: 0; margin: auto; width: fit-content; height: fit-content; max-width: calc(100% - 40px); padding: 22px 30px; border-radius: var(--r-panel); background: var(--screen); display: grid; justify-items: center; gap: 12px; text-align: center; color: var(--screen-ink-2); }
+.clip-idle-in strong { max-width: 100%; color: var(--screen-ink); font-weight: 620; font-size: 16px; }
+.clip-idle-in .bar { width: 260px; background: var(--screen-line); }
+.clip-idle-in .bar i { background: var(--screen-ink); }
+/* The screen is dark in both themes, so its button is always the light one. */
+.clip-idle-in .btn.key { background: var(--screen-ink); color: var(--screen); }
+.clip-link { min-height: 30px; }
+
+/* ---- A clip ---- */
+.clips { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 332px; gap: var(--gap); padding: 0 8px; }
+.clip-main { display: flex; flex-direction: column; gap: 8px; min-width: 0; min-height: 0; }
+.clip-head { flex: none; padding: 4px 0 2px 6px; gap: 12px; }
+.clip-head h1 { font-size: 22px; line-height: 30px; }
+.clip-head .grow { white-space: nowrap; }
+
+.clip-top { flex: 3 1 0; min-height: 214px; display: flex; gap: 8px; }
+.clip-top.no-picture { flex: none; min-height: 0; }
+.clip-picture { height: 100%; aspect-ratio: 16 / 9; max-width: calc(100% - 262px); flex: none; }
+.clip-picture video { display: block; width: 100%; height: 100%; object-fit: contain; cursor: pointer; }
+
+.clip-cut { flex: 1; display: flex; flex-direction: column; gap: 14px; padding: 12px 14px; }
+.clip-part { min-width: 0; min-height: 0; display: flex; flex-direction: column; gap: 10px; }
+.clip-part:first-child { flex: 1; }
+.no-picture .clip-cut { flex-direction: row; gap: 28px; }
+.no-picture .clip-part { flex: 1; }
+.clip-part .field.grow { width: 0; }
+.clip-part select, .clip-keep select { width: 104px; flex: none; }
+.clip-finished { flex: 1; min-height: 28px; max-height: 120px; padding: 4px 6px; }
+.no-picture .clip-finished { max-height: 58px; min-height: 58px; }
+.clip-play { width: 92px; }
+.clip-clean { padding-left: 8px; }
+.clip-clean .small { width: 32px; text-align: right; }
+.clip-save, .clip-use { display: flex; gap: 4px; }
+.clip-save .btn:first-child, .clip-use .btn:first-child { flex: 1; min-width: 0; }
+
+.clip-transport { flex: none; padding: 0 2px; min-height: 24px; }
+.clip-hint { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.clip-whole { flex: none; height: 54px; cursor: pointer; touch-action: none; }
+.clip-whole-wave { position: absolute; inset: 10px 0 3px; }
+.clip-whole > svg { position: absolute; left: 0; top: 0; width: 100%; height: 8px; }
+.clip-whole > svg path { stroke: var(--screen-ink-2); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.clip-whole > svg .on { stroke: var(--screen-ink); stroke-width: 3; }
+.clip-shown { position: absolute; top: 0; bottom: 0; min-width: 3px; border-radius: 3px; background: var(--screen-line); }
+.clip-here { position: absolute; top: 0; width: 9px; height: 7px; margin-left: -4.5px; background: var(--screen-ink); clip-path: polygon(0 0, 100% 0, 50% 100%); }
+
+.clips .clip-trim { flex: 2 1 0; height: auto; min-height: 130px; }
+/* A canvas does not stretch between two edges by itself, so each has a box. */
+.clip-stretch { position: absolute; top: 14px; bottom: 20px; }
+
+/* ---- Moments ---- */
+.clip-moments { display: flex; flex-direction: column; overflow: hidden; }
+.clip-moments-top { display: flex; flex-direction: column; gap: 8px; padding: 10px 10px 6px; }
+.clip-all { padding: 4px 4px 2px; gap: 10px; cursor: pointer; font-weight: 560; }
+.clip-all .small { font-weight: 400; }
+.clip-list { flex: 1; overflow-y: auto; scrollbar-width: thin; padding: 0 6px; position: relative; }
+.clip-list:focus-visible { outline-offset: -2px; }
+.clip-row { height: 44px; gap: 8px; padding-left: 0; }
+.clip-tick { align-self: stretch; display: grid; place-items: center; width: 32px; cursor: pointer; }
+.clip-row .sound-wave { height: 32px; }
+.clip-row .small { display: block; }
+.clip-saved { flex: none; color: var(--good); margin-right: 4px; }
+.clip-keep { padding: 10px; border-top: 1px solid var(--line); display: grid; gap: 8px; }
+.clip-keep .field.grow { width: 0; }
+.clip-keep .btn.key { flex: 1; }
+
+/* ---- Picking what to use a sound on ---- */
+.clip-targets { width: 288px; padding: 10px; }
+.clip-targets-list { height: min(380px, 50vh); overflow-y: auto; margin: 6px -6px -4px; padding: 0 4px; scrollbar-width: thin; }
+.menu .rack-row { display: flex; gap: 8px; padding: 0 10px; border-radius: var(--r-s); }
+.menu .rack-row svg { color: inherit; }
+.menu .clip-head-row { color: var(--ink); font-weight: 580; margin-top: 4px; }
+
+@media (max-width: 1180px) {
+  .clips { grid-template-columns: minmax(0, 1fr) 288px; }
+  .clip-hint { display: none; }
+}

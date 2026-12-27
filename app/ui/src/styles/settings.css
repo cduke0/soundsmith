@@ -1,0 +1,32 @@
+/* One calm column. */
+.settings { display: flex; flex-direction: column; gap: 26px; width: min(680px, 100%); margin: 0 auto; padding: 14px 0 48px; }
+.settings-back { margin: 0 0 6px -12px; }
+.settings section h2 { margin-bottom: 8px; }
+.settings section > .panel { padding: 0 16px; }
+
+.line { display: flex; align-items: center; gap: 20px; min-height: 58px; padding: 12px 0; }
+.line + .line { border-top: 1px solid var(--line); }
+.line .grow > h3 + p { margin-top: 1px; max-width: 58ch; }
+.line > .row { flex: none; }
+.line .lamp { margin-right: 1px; }
+.path { display: block; overflow-wrap: anywhere; user-select: text; }
+
+.volume { width: 200px; }
+.volume-read { width: 38px; text-align: right; color: var(--ink-2); }
+
+.news { flex-direction: column; align-items: stretch; gap: 8px; padding: 14px 0 16px; }
+.news > div { display: grid; gap: 4px; max-height: 260px; overflow: auto; color: var(--ink-2); user-select: text; }
+.news h4 { margin: 8px 0 0; font-size: inherit; font-weight: 560; color: var(--ink); }
+.news h4:first-child { margin-top: 0; }
+.news .point { position: relative; padding-left: 14px; }
+.news .point::before { content: '•'; position: absolute; left: 2px; color: var(--ink-3); }
+
+.shortcuts { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 40px; padding: 16px 0 18px; }
+.shortcuts dl, .about dl { display: grid; grid-template-columns: 1fr auto; gap: 7px 16px; margin: 9px 0 0; }
+.shortcuts dt, .about dt { color: var(--ink-2); }
+.shortcuts dd { display: flex; align-items: center; justify-content: flex-end; gap: 5px; margin: 0; }
+
+.about { flex-direction: column; align-items: stretch; gap: 9px; padding: 14px 0 16px; }
+.about p { max-width: 74ch; }
+.about summary { width: fit-content; padding: 2px 0; border-radius: 4px; font-weight: 540; cursor: pointer; }
+.about dd { margin: 0; color: var(--ink-3); }

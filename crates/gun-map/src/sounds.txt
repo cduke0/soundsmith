@@ -1,0 +1,382 @@
+# What sounds in the game are, by the names their makers gave them.
+#
+# The game only keeps a hash of each name, so these were found by trying likely
+# ones. A line is a label, = and the names it is for. {01-12} stands for each
+# number from 01 to 12, and numbers that do not exist do no harm.
+
+[resident/ambience]
+Air conditioner hum = AC_HUM_{01-02}
+Cicadas = CICADA_A_{1-2} CICADA_C_{1-2}
+Crickets = CRICKET_A_{1-2}
+Distant jet = DISTANT_JET_{01-02}_A DISTANT_JET_{01-02}_B
+Water dripping = DRIPPING_LOOP_{01-02}
+Flies = FLIES_{01-02} FLY_{01-06}
+Generator = GENERATOR_LOOP_{1-7}
+Hydraulics = GENERIC_HYDRAULIC_SERVO_LOOP
+Water lapping = IDLE_LAP_LOOP_{01-02} WATER_LAPPING_{1-3}
+Swimming = SWIM_LAP_{01-04}
+Leaf blower = LEAF_BLOWER_{01-02}
+Leaves rustling = LIGHT_RUSTLE_A LIGHT_RUSTLE_B
+Neon light buzz = NEON_{1-2}
+River = RIVER_BABBLE_{01-02} RIVER_CLOSE_{01-02}
+Metal screech = SCREECH_{1-6}
+Stones falling = STONES_FALL_{01-03}
+Trash rustling = TRASH_RUSTLE_A TRASH_RUSTLE_B
+Wind in trees = TREE_WIND_HEAVY TREE_WIND_LEAVES TREE_WIND_LIGHT
+Crowd talking = WALLA_CITY_HEAVY_{01-06} WALLA_CITY_MEDIUM_{01-06}
+Fountain = WATER_FOUNTAIN
+Waves on rocks = WAVE_ROCK_SPLASH_{01-03}
+
+[resident/animals_footsteps]
+Dog scratching = CHOP_SCRATCH_{01-05}
+Footstep: dog = DOG_PAW_STEP_{01-06}
+Footstep: hoof = HOOF_FOOTSTEP{01-03}
+Dog shaking = SHAKE_{01-02}
+Animal tail = TAIL_LIFT_{01-02} TAIL_SWAT_{01-02}
+Bird wings = WING_FLAP_{01-06} WING_GLIDE_{01-03}
+
+[resident/collision]
+Car parts after a crash = AFTER_CRASH_PART_{1-13}
+Hit: air conditioner = AIRCON_BOX_{1-3} AIRCON_VENT_{1-3}
+Hit: ammo box = AMMO_BOX_{1-3}
+Heavy hit, low part = BASSY_COLLISIONS_{1-3} SUB_{1-3}
+Hit: bicycle = BIKE_FRAME_{1-3} BIKE_RATTLE_{1-4}
+Body fall = BODY_{1-13}
+Body falling in water = BODY_FALL_WATER_{01-02}
+Bone break = BREAK_{1-11}
+Heavy hit, bright part = BRIGHT_COLLISION_{1-6}_L
+Bullet hitting concrete = BULLET_IMPACT_CONCRETE_{1-6}
+Body hit = BULLET_IMPACT_GORE_{1-6}
+Body hit, tearing layer = BULLET_TEAR_ENTRY_{1-5}
+Bullet hitting ice or tiles = BULLET_IMPACT_ICE_{1-6}
+Bullet hitting rock = BULLET_IMPACT_ROCK_{1-4}
+Bullet hitting a vehicle = BULLET_IMPACT_VEHICLE_{1-6}
+Bullet hitting wood = BULLET_IMPACT_WOOD_HEAVY_{1-4}
+Bullet hitting metal = BULLET_METAL_TEST METAL_BULLET_SOLID_{1-6} SOLID_METAL_{1-10}
+Bullet hitting glass = GTA_GLASS_BULLET_HIT_{1-4}
+Water pouring from a can = CAN_WATER_LOOP
+Hit: cardboard box = CARDBOARD_BOX_{1-6}
+Car crash, parts rattling = CAR_CLATTER_{1-3}
+Car scraping = CAR_SCRAPE_A CAR_SCRAPE_B
+Hit: wire fence = CHAINLINK_IMPACTS_HEAD_{01-04} CHAINLINK_IMPACTS_TAIL_{01-04}
+Hit: chipboard = CHIPBOARD_{1-6}
+Hit: clay pot = CLAY_POT_LARGE_{1-3} CLAY_POT_MEDIUM_{1-3} CLAY_POT_SMALL_{1-3}
+Hit: helmet = CRASH_HELMET_{1-3}
+Helmet on or off = HELMET_OFF HELMET_ON
+Heavy hit, crunch = CRUNCH_COLLISIONS_{1-3}
+Car debris sliding = DEBRIS_LOOP_A DEBRIS_LOOP_B
+Metal bending = DEFORM_{1-12}
+Heavy metal drop = DROP_{1-7}
+Hit: trash can = DUSTBIN_{1-5} DUSTBIN_{1-5}_RESO WIRE_TRASHCAN_{1-3}
+Hit: metal pole = FENCE_STRUT_{1-3}
+Foot hitting the ground = FOOT_{1-7}
+Hit: trolley = GOODS_TROLLEY_{1-3}
+Headshot, before the hit = HEADSHOT_PRESUCK_{01-05}
+Heavy hit = HEAVY_COLLISIONS_{1-4}
+Hit: wooden board = HEAVY_WOOD_BOARD_{1-6}
+Landing from a jump = JUMP_LAND_{1-5}
+Cloth flapping = JW_TENT_WIND_FLAP_{01-05}
+Hit: dumpster = LARGE_METAL_SKIP_{1-3} SKIP_{1-3}
+Hit: large tank = LARGE_TANK_{1-3} WATER_TANK_{1-6}
+Arm or leg hitting the ground = LIMB_{1-6}
+Hit: mailbox = MAIL_BOX_{1-3}
+Motorbike crash = MAIN_BIKE_COLLISION_{1-6} MOTORBIKE_COLLISION_{1-8}
+Motorbike debris = MOTORBIKE_COLLISION_DEBRIS_A MOTORBIKE_COLLISION_DEBRIS_B
+Car crash = MAIN_BODY_{1-8}
+Hit: metal bucket = METAL_BUCKET_{1-3}
+Hit: metal plate = METAL_PLATE_HOLLOW_{1-3} METAL_PLATE_MEDIUM_{1-3}
+Hit: oil barrel = OIL_BARREL_{1-5}
+Hit: oil can = OIL_CAN_{1-3}
+Window breaking = PANE_GLASS_START_{1-4} PANE_GLASS_MID_{1-4} PANE_GLASS_END_{1-4}
+Glass pieces = PANE_GLASS_PARTICLE_{1-4}
+Hit: pan = PAN_{1-3}
+Hit: parking meter = PARKING_METER_{1-3}
+Hit: pay phone = PAY_PHONE_{1-3} PAY_PHONE_RING
+Dull thud, soft ground or a car = PED_CAR_BODY_COLLISION_{1-6}
+Hit: gas pump = PETROL_PUMP_{1-3}
+Hit: plastic bin = PLASTIC_BIN_{1-3}
+Hit: plastic chair = PLASTIC_CHAIR_{1-3}
+Hit: plastic crate = PLASTIC_CRATE PLASTIC_CRATE_{2-3}
+Hit: plastic bottle = PLASTIC_DRINK_BTL PLASTIC_DRINK_BTL_{2-3}
+Hit: plastic = PLASTIC_IMPACT_HOLLOW_{01-03} PLASTIC_ITEM_SMALL_{1-3}
+Hit: portable toilet = PORTALOO_{1-3}
+RC car crash = RC_COLLISION_{1-6} RC_COLLISION_DEBRIS_LOOP RC_COLLISION_RATTLE_{1-6}
+Hit: road cone = ROAD_CONE_{1-5}
+Car rolling on its roof = ROOF_ROLL_A ROOF_ROLL_B
+Scuff = SCUFF_{1-12}
+Slow motion body hit = SLOW_MO_BULLET_BODY_{01-04} SLOW_MO_GORE_{01-03}
+Slow motion bullet impact = SLOW_MO_BULLET_IMPACT_{01-06}
+Hit: small container = SMALL_CONTAINER_{1-3}
+Small metal piece breaking = SMALL_METAL_FRACTURE_{1-6}
+Metal tearing = SMALL_METAL_TEAR_{1-3}
+Hit: metal beam = SOLID_BEAM_{1-6}
+Stones falling = STONES_FALL_LOOP_{01-02}
+TV breaking = TELEVISION_IMPLOSION_{1-4}
+Tap on glass = THICK_GLASS_TAP
+Tiles cracking = TILE_CRACK_{1-4}
+Hit: traffic barrel = TRAFFIC_BARREL_{1-3}
+Hit: trash bag = TRASH_BAG_{1-3}
+Trailer rattling = TRUCK_TRAILER_CONTAINER TRUCK_TRAILER_HEAVY TRUCK_TRAILER_HEAVY_{2-4}
+Metal pipe creaking = TUBULAR_METAL_STRESS_{1-3}
+Water splashing = WATER_SPLASH_LOOP_{01-02} WAVE_LIGHT_SPLASH
+Wicker breaking = WICKER_BREAK_{01-03}
+Hit: wooden chair = WOODEN_CHAIR_{1-3}
+Hit: wooden door = WOODEN_DOOR_{1-3}
+Hit: wooden table = WOODEN_TABLE_{1-3}
+Wood pieces falling = WOOD_DEBRIS_{01-04}
+Hit: hollow wood = WOOD_RESONANT_{01-03}
+Wood breaking = WOOD_SNAP_LARGE_{1-4} WOOD_SNAP_MEDIUM_{1-4} WOOD_TEAR_HEAVY WOOD_TEAR_LIGHT
+
+[resident/collisions]
+Bottle breaking = BOTTLE_BREAK_A_L BOTTLE_BREAK_A_R BOTTLE_BREAK_B_L_{01-02} BOTTLE_BREAK_B_R_{01-02} BOTTLE_BREAK_C_{01-07}
+Bottle rolling = BOTTLE_ROLL_A BOTTLE_ROLL_B
+Can rolling = CAN_ROLL_{1-2}
+Scrape: cardboard = CARDBOARD_SCRAPE_A
+Car glass falling = CAR_GLASS_DEBRIS_{1-6}
+Scrape: car metal = CAR_METAL_SCRAPE_{1-2}
+Scrape: cloth = CLOTH_SCRAPE_{1-2} SUIT
+Car light breaking = FRONT_LIGHT_{1-4}
+Scrape: glass bottle = GLASS_BOTTLE_SCRAPE_{1-2}
+Glass cracking = GLASS_CRACK_{01-05} GLASS_POP_{01-05} GLASS_SNAP_{01-05}
+Hit: glass = GLASS_IMPACT_{01-03}
+Glass landing = GLASS_LAND_A GLASS_LAND_B
+Glass pane falling = GLASS_PANE_FALL_A_{01-02} GLASS_PANE_FALL_B_{01-02} GLASS_PANE_FALL_C_{01-02} GLASS_PANE_FALL_D_{01-02}
+Glass smashing = GLASS_SMASH_{1-3} WINDOW_PANE_A_{01-03} WINDOW_PANE_B_{01-03} WINDOW_PANE_C_{01-03}
+Dumpster rolling = HEAVY_BIN_ROLL_A HEAVY_BIN_ROLL_B
+Heavy metal rolling = HEAVY_METAL_ROLL_A HEAVY_METAL_ROLL_B
+Leather creak = LEATHER_CREAK_{1-2}
+Scrape: leather = LEATHER_SCRAPE_{1-2}
+Hit: leather = LEATHER_STRIKE_{1-12}
+Plastic rolling = PLASTIC_ROLL_A PLASTIC_ROLL_B
+Scrape: plastic = PLASTIC_SCRAPE_C PLASTIC_SCRAPE_D
+Handle rattling = RATTLE_HANDLE_A RATTLE_HANDLE_B RATTLE_HANDLE_C
+Bullet impact, concrete pieces = SHOOT_DEBRIS_CONCRETE_{01-03}
+Knock = SINGLE_KNOCK_{1-4} SINGLE_KNOCK_THUD
+Vehicle creaking = VEHICLE_STRESS_LOOP_A VEHICLE_STRESS_LOOP_B
+Vehicle hitting water = VEHICLE_WATER_SPLASH
+Water splashing = WAVE_LIGHT_SPLASH
+Windshield breaking = WINDSHIELD_{1-4}
+Wood rolling = WOOD_ROLL_{01-02} WOOD_ROLL_SMALL_{1-3}
+Scrape: wood = WOOD_SCRAPE_{1-3}
+
+[resident/doors]
+Garage compressor = COMPRESSOR COMPRESSOR_STOP
+Door creaking = CREAK_PARTICLE SQUEAKS_WOOD_CLOSE_{01-03} SQUEAKS_WOOD_OPEN_{01-03}
+Door buzzer = DOOR_BUZZER
+Door unlocking = DOOR_UNLOCK DOOR_UNLOCK_ELECTRIC
+Farm gate = FARM_GATE_HIT
+Garage door = GARAGE_DOOR_A GARAGE_DOOR_B
+Glass door closing = GLASS_DOOR_THUD_{01-03}
+Tap on glass = GLASS_TAP
+Elevator door = LIFT_DOOR_MOVE LIFT_DOOR_SHUT
+Gate latch = MECH_GATE_LATCH_{01-03}
+Door latch = MECH_LATCH_HANDLE_{01-03} MECH_LATCH_INTERNAL_{01-03} MECH_PUSH_BAR_{01-03}
+Metal door squeaking = METAL_SQUEAK_{01-05} METAL_SQUEAK_RUSTY_{01-03}
+Pushing a door = PUSH_HAND_SLAP_{01-03} PUSH_METAL_{01-03} PUSH_WOOD_{01-03}
+
+[resident/explosions]
+Fire = BURN_LOOP MAIN_FIRE_LOOP MED_FIRE SMALL_FIRE
+Explosion, pieces falling = CARD_PARTICLE_{1-8} DEBRIS_{1-16} DUST_{1-16} GRAVEL_PARTICLE_{1-6}
+Distant explosion = EXPLOSION_DISTANT_{01-03} EXPLOSION_DISTANT_SWEETENER_{01-03} EXPLOSION_ECHO_{01-03}
+Explosion = EXPLOSION_GENERAL_{01-03}.L EXPLOSION_GENERAL_{01-03}.R EXPLOSION_IMPACT_{01-05}.L EXPLOSION_IMPACT_{01-05}.R EXPLOSION_PRE_{01-03}
+Metal explosion = METAL_EXPLOSION_{01-04}
+Electric sparks = SPARK_CLICK_{01-04} ZAP_{01-04}
+
+[resident/feet_materials]
+Footstep: carpet = CARPET_HEEL_WALK_{01-06} CARPET_TOE_WALK_{01-06}
+Footstep: mud = DEEP_MUD_STEP_SWEETENER_{01-03} JW_FOOTSTEP_MUD_RUN_{01-06} JW_FOOTSTEP_MUD_SWTNR_{01-06} JW_FOOTSTEP_MUD_WALK_{01-06}
+Footstep: water = FOOTSTEP_WATER_{01-05} FOOTSTEP_WATER_SWTNR_{01-02} FOOT_PUDDLE_WATER{01-03} PUDDLE_DEEP_{01-05}
+Footstep: grit = JW_AW_GRIT_{01-06}
+Footstep: bare feet = JW_BAREFOOT_HEEL_RUN_{01-06} JW_BAREFOOT_HEEL_WALK_{01-06} JW_BAREFOOT_TOE_RUN_{01-06} JW_BAREFOOT_TOE_WALK_{01-06}
+Footstep: boots = JW_BOOTS_HEEL_WALK_{01-06} JW_BOOTS_TOE_WALK_{01-06}
+Footstep: dirt = JW_DIRT_HEEL_WALK_{01-06} JW_DIRT_TOE_WALK_{01-06}
+Footstep: dress shoes = JW_DRESS_SHOE_HEEL_WALK_{01-06} JW_DRESS_SHOE_TOE_WALK_{01-06}
+Footstep: grass = JW_GRASS_HEEL_WALK_{01-06} JW_GRASS_TOE_WALK_{01-06}
+Footstep: gravel = JW_GRAVEL_LARGE_HEEL_WALK_{01-06} JW_GRAVEL_LARGE_TOE_WALK_{01-06} JW_GRAVEL_SMALL_HEEL_WALK_{01-06} JW_GRAVEL_SMALL_TOE_WALK_{01-06}
+Footstep: high heels = JW_HIGH_HEEL_HEEL_WALK_{01-06} JW_HIGH_HEEL_TOE_WALK_{01-06}
+Footstep: leaves = JW_LEAVES_HEEL_WALK_{01-06} JW_LEAVES_TOE_WALK_{01-06}
+Footstep: rubber soles = JW_RUBBER_HEEL_WALK_{01-06} JW_RUBBER_TOE_WALK_{01-06}
+Footstep: sand = JW_SAND_RUN_{01-06} JW_SAND_WALK_{01-06}
+Footstep: wet sand = JW_SAND_WET_RUN_{01-06} JW_SAND_WET_WALK_{01-06}
+Footstep: hollow wood = WOOD_HOLLOW_WALK_HEEL_{01-06} WOOD_HOLLOW_WALK_TOE_{01-06}
+Footstep: wood = WOOD_SOLID_WALK_HEEL_{01-06} WOOD_SOLID_WALK_TOE_{01-06}
+Foot scuff: carpet = JW_SCUFF_CARPET_{01-03}
+Foot scuff: concrete = JW_SCUFF_CONCRETE_{01-03}
+Foot scuff: dirt = JW_SCUFF_DIRT_{01-03}
+Foot scuff: grass = JW_SCUFF_GRASS_LEAVES_{01-03}
+Foot scuff: gravel = JW_SCUFF_GRAVEL_{01-03}
+Foot scuff: ice = JW_SCUFF_ICE_{01-03}
+Foot scuff: hard floor = JW_SCUFF_MARBLE_WOOD_SOLID_{01-03}
+Foot scuff: metal = JW_SCUFF_METAL_HOLLOW_{01-03}
+Foot scuff: mud = JW_SCUFF_MUD_{01-03}
+Foot scuff: puddle = JW_SCUFF_PUDDLE_{01-03}
+Foot scuff: sand = JW_SCUFF_SAND_{01-03}
+Foot scuff: snow = JW_SCUFF_SNOW_{01-03}
+Foot scuff: creaky wood = JW_SCUFF_WOOD_CREAKY_{01-03}
+
+[resident/feet_resident]
+Water splashing = SPLASH_LOOP
+
+[resident/frontend]
+Character switch ready = CHARACTER_SWITCH_READY_{01-02}_LOOP_LEFT CHARACTER_SWITCH_READY_{01-02}_LOOP_RIGHT
+Drone menu = DRONE_MENU_BACK DRONE_MENU_SELECT
+Pickup = FRONT_END_PICK_UP_V{1-2}
+Countdown go = GO.L GO.R
+Rank up = JW_RANK_UP_SMALL_JEFFSELECT_LEFT JW_RANK_UP_SMALL_JEFFSELECT_RIGHT
+Checkpoint = MINI_GAME_CHECKPOINT_NORMAL.L MINI_GAME_CHECKPOINT_NORMAL.R
+Checkpoint missed = MINI_GAME_CHECKPOINT_MISSED
+Menu select = MINI_GAME_SELECT
+Score multiplier = MULTIPLIER_UP.L MULTIPLIER_UP.R
+Pause menu = PAUSE_GAME_LEFT PAUSE_GAME_RIGHT
+Phone camera = PHONE_CAMERA_{01-03}
+Wind high up = SKY_BREEZE_{01-02} SKY_GUST_{01-02}
+Wasted screen = WASTED_BED_LEFT WASTED_BED_RIGHT WASTED_FLASH_LEFT WASTED_FLASH_RIGHT
+
+[resident/melee]
+Punch, body layer = BODY_{1-3}
+Punch to the body = BODY_BLOW_{1-3}
+Elbow hit = ELBOW_{1-5}
+Punch to the face = FACE_{1-10}
+Punch = FIST_{1-9}
+Grab = GRAB_GENERIC_{1-3} METAL_GRAB_{01-03}
+Hatchet hitting a body = HATCHET_CHOP_{01-05}
+Hatchet hit = HATCHET_HIT_{01-03}
+Headbutt = HEADBUTT_{1-4}
+Knee hit = KNEE_{1-3}
+Knife stab = KNIFE_STAB_{1-4}
+Neck break = NECK_BREAK
+Blade cut = SLICE_{01-02}
+Stomp or kick = STOMP_KICK_{1-5}
+Choking = THROTTLE
+
+[resident/movement]
+Scuff in leaves = BOOT_LEAVES_SCUFF{01-03}
+Camera flash = CAM_FLASH_{01-02}
+Phone = CEL_PHONE_CLOSE_{01-02} CEL_PHONE_OFF_{01-02} CEL_PHONE_OPEN_{01-02}
+Clothes = CHANGEDIR{01-04} CHANGEDIRSWEET{01-04}
+Cigarette = CIGARETTE_FLICK_ASHES_{01-02} CIGARETTE_LIGHTER_{01-02} CIGARETTE_PUFF_{01-03} CIGARETTE_SIZZLE_{01-02}
+Clap = CLAP_{01-04}
+Knuckles cracking = KNUCKLE_{01-06}
+Leaves moving = LEAF_MOVEMENT_{01-02} WIND_FOLIAGE_HEAVY
+Clothes: leather = LEATHER_WALK_{01-05}
+Paper flapping = PAPER_FLAP_{01-02} PAPER_FLAP_LOOP_{01-02}
+Picking up bullets = PICK_UP_BULLETS
+Coins in a pocket = POCKETCHANGE_{1-5}
+Fart = TREVOR_FART_{01-05}
+
+[resident/player_switch]
+Character switch = PLAYER_SWITCH_IN_LEFT PLAYER_SWITCH_IN_RIGHT
+
+[resident/vehicles]
+Car alarm turned off = ALARM_DISARM_{1-2}_A ALARM_DISARM_{1-2}_B
+Car alarm turned on = SET_CAR_ALARM
+Ambulance siren = AMBULANCE_WARNING
+Air brakes = BRAKE_RELEASE
+Car alarm = CAR_ALARM_{1-4}
+Car lock = CAR_DOOR_LOCK
+Car horn = CAR_HORN_LIGHT_{1-6} CAR_HORN_MED_{1-8}
+Horn = DUCK FART HORN_{01-02}
+Fire truck horn = FIRE_TRUCK_HORN
+Truck horn = LARGE_TRUCK_HORN SMALL_TRUCK_HORN
+Boat horn = TRAWLER_HORN TUG_HORN
+Train horn = TRAIN_AIRHORN_LOOP_{01-02}
+Damaged engine = DAMAGE_LOOP_A DAMAGE_LOOP_B EXTRA_DAMAGE_{1-5}_A
+Skid: dirt = DIRT_SKID_A DIRT_SKID_B
+Skid: metal = METAL_SKID_{01-02}
+Skid: tarmac = TARMAC_SKID_SCRAPE_{1-2} TYRE_CHIRP_{1-6}
+Aircraft dive = DIVE_{01-02}
+Exhaust pop = EX_CRACKLE_LOOP_{1-2} POP UPGRADE_POP_{1-10}
+Flat tire = FLAT_TYRE_{1-13}
+Gear grinding = GEAR_GRIND_{1-2}
+Car glass breaking = GLASS_DEBRIS_{01-05} GLASS_POP_A GLASS_POP_B
+Tire bump: dirt = TYRE_BUMP_DIRT_{1-4}
+Tire bump: grass = GRASS_TYRE_BUMP_{1-4}
+Tire bump: gravel = GRAVEL_TYRE_BUMP_{1-4}
+Tire bump: sand = SAND_TYRE_BUMP_{1-4}
+Tire bump: road = TYRE_BUMP_{1-4}
+Vehicle grinding = HEAVY_GRIND_A
+Helicopter = HELI_DIST_{01-02} HELI_SWEETENER_TL_{01-02}
+Jet starting = JET_STARTUP_{01-02}
+Vehicle landing = JUMPLAND_{01-03} TYRE_LAND_{1-3}
+Leaves under tires = LEAVES_SETTLE_{1-15}
+Car door closing = LUXURY_CLOSE_{1-3} MUSCLE_CAR_CLOSE PICKUP_CLOSE_{1-3} SALOON_NEW_CLOSE_{1-3} SALOON_OLD_CLOSE_{1-3} SMALL_CAR_CLOSE_{1-3}
+Truck door opening = TRUCK_OPEN
+Plane door opening = PROP_PLANE_DOOR_OPEN
+Propeller starting = PROP_START PROP_STARTUP_{01-02}
+Reversing beep = REVERSE_WARNING
+Rubber squeak = RUBBER_SQUEAK_{01-02}
+Squeak = SQUEAK_{01-05}
+Siren = SIREN_{1-3} SIREN_QUICK_{01-04}
+Stones under tires = STONE_{1-6}
+Suspension = SUSPENSION_COLLISION_{1-5} SUSPENSION_DOWN SUSPENSION_DOWN_{1-3} SUSPENSION_UP SUSPENSION_UP_{1-3}
+Car passing by = TAIL_{1-3}_L TAIL_{1-3}_R
+Transmission whine = TRANS_SYNTH_LOOP
+Van interior = VAN_INTERIOR_LOOP_{1-2}
+Train = V_TRAIN_CARRIAGE{01-03} V_TRAIN_CLACK{01-03}
+Tires on a wet road = WET_ROAD_LOOP_A WET_ROAD_LOOP_B
+Wheel without a tire = WHEEL_DEBRIS_A WHEEL_DEBRIS_B
+
+[resident/weapons]
+Gear rattle = ABSEIL_GEAR_RATTLE_{01-03}_A ABSEIL_GEAR_RATTLE_{01-03}_B ABSEIL_GEAR_RATTLE_{01-03}_C ABSEIL_GEAR_THUD_{01-03}
+Leather gear creak = ABSEIL_LEATHER_CREAK_{01-03}
+Bubbles = BUBBLE_LOOP_{01-02}
+Weapon charging = CHARGE
+Breath = EXHALE INHALE
+Fire extinguisher = FIRE_EXTING_LP{1-3}
+Gas can = GLUG_{1-9} SPLOOSH_{1-6}
+Empty gun click = GTA5_DRYFIRE_VER{1-4} PISTOL_DRY_FIRE_{01-02} RIFLE_DRY_FIRE_{01-02} RPG_DRY_FIRE_{01-02} SHOTGUN_DRY_FIRE_{01-02} SMG_DRY_FIRE_{01-02}
+Sniper bolt = GTA5_SNP_BOLT_CLOSE_{1-2}
+Distant sniper shot = GUN_DSTNT_SWTNR_SNPR_{1-3}
+Gun mechanism = HGUN_MECH_OVERLAY_A_{1-3}
+Laser = LAZER_{01-06} LAZER_HUG_{01-02} LAZER_LRG_{01-03} LAZER_MED_{01-04}
+Handling a gun = LMG_FOLEY_HANDLING_{1-4} MGN_50BMG_HANDLING_{1-7}
+Slow motion shell = METAL_SHELL_SLOWMO_A{01-05} METAL_SHELL_SLOWMO_B{01-05} PLASTIC_SHELL_SLOWMO_A{01-03} PLASTIC_SHELL_SLOWMO_B{01-03}
+Molotov slosh = MOLATOV_THROW_SLOSH_{01-02}
+Railgun shot = RAILGUN_BOOM.R RAILGUN_BRIGHT.R RAILGUN_TONAL.R SPL_RAILGUN{1-2}.L SPL_RAILGUN.L
+Railgun charging = RAILGUN_CHARGE_{01-02} RAILGUN_CLICKS RAILGUN_RECHARGE_END RAILGUN_RECHARGE_START
+Rocket going in = RPG_ROCKET_INSERT_VERA_EQ
+Shotgun pump = SHT_PUMP_ACTION_VER1_PRTB SHT_PUMP_CLOSE SHT_PUMP_OPEN
+Camera shutter = SHUTTER_RELEASE
+Slow motion shot = SLOW_MO_SHOT_{01-09}A_LEFT SLOW_MO_SHOT_{01-09}A_RIGHT SLOW_MO_SHOT_{01-17}_L SLOW_MO_SHOT_{01-17}_R SLOW_MO_SHOT_{01-09}_LEFT SLOW_MO_SHOT_{01-09}_RIGHT SLOW_MO_SHOT_HUGE_{01-02}_LEFT SLOW_MO_SHOT_HUGE_{01-02}_RIGHT
+Slow motion gun mechanism = SLOW_MO_WEAPON_ANIM_{01-16}
+Grenade launcher shot = SPL_GRENADE_THUNK SVK_GRENADE_LNCHR_C.L
+
+[resident/weather]
+Rain on a car = CAR_RAIN_LOOP_{1-2}
+Rain on plastic = PLASTIC_RAIN_{01-11}
+Rain in puddles = PUDDLE_RAIN_{01-06}
+Thunder = ROLL_{01-02}_LEFT ROLL_{01-02}_RIGHT STRIKE_01_{1-2}_LEFT STRIKE_01_{1-2}_RIGHT
+Wind = WIND_ERATIC_{01-02} WIND_RAINY_{01-03} WIND_SOFT_{01-02} WIND_STORMY_{01-02}
+
+[weapons_player/spl_railgun]
+Railgun shot = RAILGUN_BOOM.L RAILGUN_BRIGHT.L RAILGUN_TONAL.L
+
+# Named events, for the sounds in them that have no name yet.
+[events]
+Menu or score = HUD_FRONTEND_DEFAULT_SOUNDSET HUD_MINI_GAME_SOUNDSET CELEBRATION_SOUNDSET DLC_HEIST_PLANNING_BOARD_SOUNDS DLC_Dmod_Prop_Editor_Sounds
+Race countdown = RESIDENT_FRONTEND_321.L RESIDENT_FRONTEND_321.R
+Police radio = DLC_AS_VNT_Checkpoint_Police_Notification
+Phone = DLC_HEIST_Safehouse_Intro_Phone_Push_Nav_Button_Sound DLC_HEIST_Safehouse_Intro_Phone_Push_Go_Button_Sound DLC_H4_MM_Text_Arrive_Sound
+Metal detector = Island_Metal_Detector
+Horn = DLC_HALLOWEEN_BTYPE2_HORN kart_horn_03
+Putting down a drink = Boardroom_Drink_Pick_Up_Master Boardroom_Drink_Put_Down_Master
+Sniffing = Exec1_Desk_Sniff_Master
+Hitting someone with a gun = DLC_HEIST_CROWD_CONTROL_SOUNDS
+Coin = DLC_Biker_Jukebox_Insert_Coin
+USB stick = dlc_xm_anim_morgue_usb_insert
+Picking a lock = DLC_H4_SAFE_CODES_PICK_LOCK_01 dlc_hei4_anims_safe_codes_pick_lock
+Car crusher = dlc_vw_body_disposal_sounds
+Crop duster = Crop_Dusting_Spray_lp Crop_Dusting_Sounds
+Train crash = DAX_1_6_Train_Crash_master
+Inflatable breaking = ent_dst_inflatable
+Hotwiring a jetpack = thruster_foley_hotwire
+Pop-up headlights = astrale_headlights_ss
+Submarine creaking = DLC_H4_Submarine_Sink
+Thermal charge burning = scr_ch_finale_thermal_burn
+Putting on armor = DLC_GR_Steal_Miniguns_Armour_On
+Picking a plant = Business_Weed_Sorter_Break_Bud_Master
+Picking up a bag = DLC_H4_BAG_PICK_UP
+Hand on a table = DLC_GR_Hand_On_Table
+Minigun barrels spinning = SPL_MINIGUN_SERVO_SUPER_SLOW_MO VEH_VALKYRIE_SERVO_SUPER_SLOW_MO
+Steam pipe = dlc_xm_int_bse_tun_pipes_hiss_01 dlc_xm_int_bse_tun_pipes_hiss_02
+Spray can = dlc_24-1_Poster_Tag_Shake_OneShot dlc_24-1_Poster_Tag_Grab_Spraypaint_Can dlc_24-1_Poster_Tag_Put_Paint_In_Pocket dlc_24-1_Poster_Tag_Get_Paint_From_Pocket

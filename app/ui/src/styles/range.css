@@ -1,0 +1,46 @@
+.range { flex: 1; min-height: 0; display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: var(--gap); padding: 0 8px; }
+.range-guns { overflow-y: auto; padding: 0 6px 12px; }
+.range-main { display: flex; flex-direction: column; gap: 12px; min-height: 0; padding: 6px 6px 8px 8px; }
+.range-stage { flex: 1; min-height: 160px; position: relative; display: grid; }
+.range-screen { min-height: 0; cursor: crosshair; touch-action: none; }
+.range-screen:focus-visible { outline-offset: -3px; }
+.range-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 260ms ease; }
+.seen .range-canvas { opacity: 1; }
+.scope { position: absolute; inset: 0; width: 100%; height: 100%; }
+/* Over the scene, the sound is a strip along the bottom. It is there from the start, so nothing jumps when the scene appears. */
+.staged .scope { inset: auto 0 0; height: 64px; background: linear-gradient(transparent, rgb(8 9 11 / 0.55)); }
+/* The gun is in the lower right corner. */
+.staged .range-ammo { right: auto; left: 16px; bottom: 74px; flex-direction: row-reverse; }
+.staged .range-ammo strong { min-width: 0; text-align: left; }
+.staged .range-hint { bottom: auto; top: 14px; }
+.staged .range-hint, .staged .range-ammo { text-shadow: 0 1px 6px rgb(0 0 0 / 0.7); }
+.range-screen.seen.aiming { cursor: none; }
+.range-hint { position: absolute; left: 16px; bottom: 14px; color: var(--screen-ink-2); font-weight: 540; }
+.range-ammo { position: absolute; right: 16px; bottom: 10px; display: flex; align-items: flex-end; gap: 12px; }
+.range-ammo strong { min-width: 1.6em; text-align: right; font-size: 44px; line-height: 0.9; font-weight: 680; font-stretch: 122%; letter-spacing: -0.03em; color: var(--screen-ink); }
+.rounds { display: flex; gap: 2.5px; align-items: flex-end; height: 20px; }
+.rounds i { width: 3px; height: 18px; border-radius: 2px 2px 0 0; background: var(--screen-ink); transition: opacity 90ms ease, transform 120ms var(--out); }
+.rounds i.spent { opacity: 0.16; transform: translateY(3px); }
+.range-places { flex: none; }
+.range-pads { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; flex: none; }
+@media (max-width: 1180px) { .range-pads { grid-template-columns: repeat(3, 1fr); } }
+.range-pad { display: flex; align-items: center; gap: 9px; height: 44px; padding: 0 12px; border: 0; border-radius: var(--r-panel); background: var(--deck); box-shadow: var(--edge); font-weight: 560; cursor: pointer; text-align: left; transition: background-color 120ms ease, transform 130ms var(--out); }
+.range-pad span { flex: 1; white-space: nowrap; }
+.range-pad svg { flex: none; color: var(--ink-3); }
+.range-pad:hover:not(:disabled) { background: var(--raised); }
+.range-pad:active:not(:disabled) { transform: scale(0.98); }
+.range-pad:disabled { opacity: 0.5; cursor: default; }
+
+/* While the scene loads. The mouse goes through it: firing already works. */
+.cover { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; pointer-events: none; color: var(--screen-ink); animation: cover-in 200ms ease; }
+.cover.out { opacity: 0; transition: opacity 320ms ease; }
+@keyframes cover-in { from { opacity: 0; } }
+.cover > * { width: min(420px, 70%); }
+.cover-wave { position: relative; height: 76px; }
+.cover-wave .wave { position: absolute; inset: 0; width: 100%; height: 100%; }
+.cover-line { position: relative; height: 2px; margin-top: 10px; border-radius: 1px; background: var(--screen-line); overflow: hidden; }
+.cover-lit { position: absolute; inset: 0; overflow: hidden; transform: translateX(-100%); will-change: transform; }
+.cover-lit > * { position: absolute; inset: 0; transform: translateX(100%); will-change: transform; }
+.cover-line i { background: var(--screen-ink); }
+.cover-words { display: flex; margin-top: 12px; font-weight: 560; }
+.cover-note { min-height: 1.45em; margin-top: 2px; color: var(--screen-ink-2); }

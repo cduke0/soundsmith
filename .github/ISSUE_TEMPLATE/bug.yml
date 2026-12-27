@@ -1,0 +1,66 @@
+name: Something is wrong
+description: A crash, a wrong sound, or a pack that does not work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read this. **Do not attach game files**, and look for your name in pictures and folder paths before you post them.
+
+        A way to make Soundsmith write where it should not, or run something, belongs in a private report. SECURITY.md in this project tells how.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: If the app showed a message, copy it word for word.
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can someone else see it?
+      description: The steps, and the pack if you can share it (Packs, then Share).
+      placeholder: |
+        1. Open the Workbench and pick the Carbine Rifle
+        2. ...
+    validations: { required: true }
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is it wrong?
+      options:
+        - Workbench or a sound
+        - Range
+        - Clips
+        - Forge
+        - Packs, or opening someone's pack
+        - Installing or restoring
+        - It is only wrong in the game
+        - Updates or the installer
+        - The command line
+        - Somewhere else
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: Version of Soundsmith
+      description: At the top of Updates in Settings.
+      placeholder: 1.0.0
+    validations: { required: true }
+  - type: dropdown
+    id: game
+    attributes:
+      label: Where do you play?
+      multiple: true
+      options: [FiveM, GTA V from Steam, GTA V from Epic Games, GTA V from Rockstar Games]
+    validations: { required: true }
+  - type: input
+    id: windows
+    attributes:
+      label: Version of Windows
+      description: Press the Windows key, type winver and open it.
+      placeholder: Windows 11 24H2
+  - type: input
+    id: graphics
+    attributes:
+      label: Graphics card
+      description: Only for the picture in the Range.
