@@ -1,0 +1,15 @@
+[package]
+name = "sound-forge"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+serde = { version = "1", features = ["derive"] }
+sound-engine = { path = "../sound-engine" }
+
+[dev-dependencies]
+serde_json = "1"

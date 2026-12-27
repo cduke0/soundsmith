@@ -1,0 +1,88 @@
+name: Release Please
+
+# After every push to main this keeps one pull request open with the next
+# release: its version, worked out from the titles since the last one, in every
+# file that has it. Merging that pull request puts the tag on it and opens a
+# draft release. The Release workflow then builds the files for it. Nobody sees
+# anything of it until the owner publishes the draft. See docs/releasing.md.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  # Not "release-...", which the workflow that this calls uses.
+  group: next-release
+  cancel-in-progress: false
+
+jobs:
+  next:
+    name: Pull request for the next release
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write       # its branch, the tag and the draft
+      pull-requests: write
+      issues: write         # the labels on it
+      actions: write        # starts the checks on it
+    outputs:
+      created: ${{ steps.release.outputs.release_created }}
+      tag: ${{ steps.release.outputs.tag_name }}
+    steps:
+      - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7 # v5.0.0
+        id: release
+        with:
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json
+
+      # Release Please leaves CHANGELOG.md alone, because it is written for
+      # players. What is under "Next" there gets its version here, every time
+      # the branch is made anew.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.release.outputs.prs_created == 'true'
+        with:
+          ref: ${{ fromJSON(steps.release.outputs.pr || '{}').headBranchName }}
+          persist-credentials: false
+
+      - name: Give the news its version
+        if: steps.release.outputs.prs_created == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: ${{ fromJSON(steps.release.outputs.pr || '{}').headBranchName }}
+        run: |
+          python3 tools/release.py name
+          if git diff --quiet; then
+            echo 'There is no "## Next" in CHANGELOG.md.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m 'chore: name the news after the version' -- CHANGELOG.md
+          # The checkout keeps no password, so it is only there for this one push.
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::${auth}"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic ${auth}" push origin "HEAD:refs/heads/${BRANCH}"
+
+      # GitHub starts nothing by itself for what a workflow has pushed.
+      - name: Start the checks on it
+        if: steps.release.outputs.prs_created == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BRANCH: ${{ fromJSON(steps.release.outputs.pr || '{}').headBranchName }}
+        run: gh workflow run ci.yml --ref "$BRANCH"
+
+  release:
+    name: Release
+    needs: next
+    if: needs.next.outputs.created == 'true'
+    uses: ./.github/workflows/release.yml
+    with:
+      tag: ${{ needs.next.outputs.tag }}
+    permissions:
+      contents: write   # only for the job that makes the draft
+    secrets:
+      TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}

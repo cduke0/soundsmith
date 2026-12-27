@@ -1,0 +1,13 @@
+[package]
+name = "gta-archive"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+rpf-archive = "=0.10.0"
+flate2 = "1"
+sha1 = "0.10"
