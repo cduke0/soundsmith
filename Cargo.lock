@@ -1554,7 +1554,7 @@ dependencies = [
  "flate2",
  "gta-archive",
  "rage-formats",
- "roxmltree",
+ "roxmltree 0.21.3",
  "serde",
  "serde_json",
 ]
@@ -1617,7 +1617,7 @@ dependencies = [
  "anyhow",
  "gta-archive",
  "gta-audio",
- "roxmltree",
+ "roxmltree 0.21.3",
  "serde",
  "serde_json",
 ]
@@ -2955,7 +2955,7 @@ dependencies = [
  "anyhow",
  "flate2",
  "json",
- "roxmltree",
+ "roxmltree 0.20.0",
  "texture2ddecoder",
 ]
 
@@ -3085,6 +3085,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "6c20b6793b5c2fa6553b250154b78d6d0db37e72700ae35fad9387a46f487c97"
 
 [[package]]
+name = "roxmltree"
+version = "0.21.3"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4a9cd7b33b8883867a277a43930e18c9ba8a6e0c4950fddc95e4bab50609787a"
+dependencies = [
+ "memchr",
+]
+
+[[package]]
 name = "rpf-archive"
 version = "0.10.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3095,7 +3104,7 @@ dependencies = [
  "cipher",
  "flate2",
  "lzxd",
- "roxmltree",
+ "roxmltree 0.20.0",
  "ruzstd",
  "sha1",
 ]

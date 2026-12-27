@@ -10,7 +10,7 @@ repository.workspace = true
 anyhow.workspace = true
 gta-archive = { path = "../gta-archive" }
 gta-audio = { path = "../gta-audio" }
-roxmltree = "0.20"
+roxmltree = "0.21"
 serde = { version = "1", features = ["derive"] }
 
 [dev-dependencies]

@@ -11,6 +11,6 @@ anyhow.workspace = true
 flate2 = "1"
 gta-archive = { path = "../gta-archive" }
 rage-formats = { version = "=0.5.2", default-features = false }
-roxmltree = "0.20"
+roxmltree = "0.21"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
