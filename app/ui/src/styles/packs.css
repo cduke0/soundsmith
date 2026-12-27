@@ -1,0 +1,52 @@
+.packs { flex: 1; min-height: 0; display: grid; grid-template-columns: 400px minmax(0, 1fr); gap: 16px; padding: 0 8px; }
+
+/* ---- Your packs ---- */
+.packs-mine { display: flex; flex-direction: column; min-height: 0; }
+.packs-mine > header { flex: none; padding: 4px 0 12px 6px; }
+.packs-mine h1, .packs-head h1 { font-size: 22px; line-height: 30px; white-space: nowrap; }
+.packs-list { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; display: flex; flex-direction: column; gap: 8px; padding-bottom: 12px; }
+.pack-card { flex: none; display: flex; flex-direction: column; gap: 10px; padding: 11px 10px 12px 14px; transition: background-color 120ms ease; }
+.pack-card.on { background: var(--raised); }
+.pack-now { padding: 0 6px; color: var(--ink-2); font-weight: 560; white-space: nowrap; }
+.pack-pads { height: 34px; margin-right: 4px; display: grid; grid-template-columns: repeat(8, 1fr); }
+.pack-pads button { min-width: 0; padding: 4px 5px; border: 0; border-left: 1px solid var(--screen-line); background: transparent; cursor: pointer; }
+.pack-pads button:first-child { border-left: 0; }
+.pack-pads button:hover, .pack-pads button.on { background: var(--screen-line); }
+.pack-pads button:focus-visible { outline-offset: -2px; border-radius: var(--r); }
+
+/* ---- Someone else's ---- */
+.packs-none { display: grid; justify-items: center; align-content: center; gap: 10px; padding: 24px; margin-bottom: 8px; text-align: center; }
+.packs-none > svg { color: var(--ink-3); }
+.packs-none p { max-width: 48ch; text-wrap: balance; }
+.packs-none .row { margin: 8px 0 4px; }
+.packs-none h2 { max-width: 100%; }
+.packs-none .bar { width: 260px; margin-top: 8px; }
+
+.packs-theirs { display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.packs-head { flex: none; padding: 4px 0 10px; }
+.packs-head p { margin-top: 1px; }
+.packs-do { flex: none; display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 10px 10px 10px 12px; }
+.packs-all { gap: 10px; min-height: 30px; font-weight: 560; cursor: pointer; }
+.packs-take { max-width: 260px; }
+.packs-inside { flex: 1; min-height: 0; overflow-y: auto; scrollbar-width: thin; display: flex; flex-direction: column; gap: 22px; padding: 14px 4px 20px 0; }
+.packs-problems { padding: 12px 14px; border-radius: var(--r-panel); background: var(--deck); user-select: text; }
+.packs-problems svg { color: var(--warn); }
+.packs-title { gap: 10px; padding-left: 6px; cursor: pointer; width: fit-content; }
+.packs-pad .tile-screen { display: flex; align-items: center; justify-content: center; padding: 0; color: var(--screen-ink-2); }
+.packs-pad .tile-main:focus-visible { outline-offset: -2px; }
+.packs-pad.on { background: var(--pressed); }
+.packs-small { flex: 1; min-width: 0; height: 100%; padding: 0 5px; }
+.packs-small + .packs-small { border-left: 1px solid var(--screen-line); }
+/* Room for the tick. */
+.packs-small:first-child { flex: 1 0 20px; padding-left: 25px; }
+/* On the screen, so these are dark in both themes too. */
+.packs-tick { position: absolute; left: 10px; top: 10px; pointer-events: none; }
+.packs-tick .tick { background: var(--screen); box-shadow: inset 0 0 0 1.5px var(--screen-ink-2), 0 0 0 2px var(--screen); }
+.packs-tick .tick:checked { background: var(--screen-ink); box-shadow: 0 0 0 2px var(--screen); }
+.packs-tick .tick::after { border-color: var(--screen); }
+
+@media (max-width: 1180px) {
+  .packs { grid-template-columns: 330px minmax(0, 1fr); gap: 12px; }
+  .packs-mine > header { gap: 6px; }
+  .packs-mine > header .btn { padding: 0 10px; }
+}

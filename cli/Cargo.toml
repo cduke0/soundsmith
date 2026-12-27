@@ -1,0 +1,20 @@
+[package]
+name = "soundsmith"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+clap = { version = "4", features = ["derive"] }
+gta-archive = { path = "../crates/gta-archive" }
+gta-audio = { path = "../crates/gta-audio" }
+gun-map = { path = "../crates/gun-map" }
+pack-builder = { path = "../crates/pack-builder" }
+serde_json = "1"
+sound-engine = { path = "../crates/sound-engine" }
+popular-sounds = { path = "../crates/popular-sounds" }
+sound-forge = { path = "../crates/sound-forge" }
+studio = { path = "../crates/studio" }

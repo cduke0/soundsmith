@@ -1,0 +1,23 @@
+[workspace]
+resolver = "2"
+members = ["crates/gta-archive", "crates/gta-audio", "crates/gta-models", "crates/gun-map", "crates/pack-builder", "crates/popular-sounds", "crates/sound-engine", "crates/sound-forge", "crates/studio", "tools/dev-bridge", "cli", "app/src-tauri"]
+
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+# What Tauri and its helpers need. The app's own code would do with 1.89.
+rust-version = "1.97"
+license = "MIT"
+repository = "https://github.com/cduke0/soundsmith"
+
+[workspace.dependencies]
+anyhow = "1"
+
+# Game files are over 100 MB, so tests need optimised code to finish quickly.
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+strip = "symbols"

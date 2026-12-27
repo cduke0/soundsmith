@@ -1,0 +1,17 @@
+[package]
+name = "gun-map"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+gta-archive = { path = "../gta-archive" }
+gta-audio = { path = "../gta-audio" }
+roxmltree = "0.20"
+serde = { version = "1", features = ["derive"] }
+
+[dev-dependencies]
+serde_json = "1"

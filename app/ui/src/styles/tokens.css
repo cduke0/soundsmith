@@ -1,0 +1,77 @@
+/* The chassis is grey and quiet. Colour is kept for sound: orange is low, yellow is
+   middle, blue is high, in every waveform and meter. Anything else that is coloured
+   is a status: good, warning or bad. */
+
+:root {
+  --font: 'Archivo Variable', 'Segoe UI', sans-serif;
+
+  --lo: #ff5c38;
+  --mid: #ffc04a;
+  --hi: #86dcf2;
+
+  /* Displays stay dark in both themes, like the screen on a piece of gear. */
+  --screen: #101113;
+  --screen-2: #18191c;
+  --screen-line: #26272b;
+  --screen-ink: #f2f0ea;
+  --screen-ink-2: #9a9994;
+
+  --r-panel: 10px;
+  --r: 7px;
+  --r-s: 5px;
+  --gap: 8px;
+
+  --out: cubic-bezier(0.23, 1, 0.32, 1);
+  --in-out: cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --chassis: #1b1c1e;
+  --deck: #232427;
+  --raised: #2e2f33;
+  --hover: #36373c;
+  --pressed: #3f4046;
+  --line: #34353a;
+  --line-2: #4a4b51;
+  /* Outlines of things that can be used, so they are easy to find. */
+  --rim: #75767d;
+  --ink: #f2f0ea;
+  --ink-2: #b3b2ad;
+  --ink-3: #9a9994;
+  --key: #f2f0ea;
+  --key-hover: #ffffff;
+  --key-ink: #17181a;
+  --good: #7fd49a;
+  --warn: #ffb648;
+  --bad: #ff8577;
+  --focus: #f2f0ea;
+  --edge: inset 0 1px 0 rgb(255 255 255 / 0.05);
+  --float: 0 0 0 1px rgb(255 255 255 / 0.07), 0 18px 50px -8px rgb(0 0 0 / 0.7);
+  --veil: rgb(10 10 11 / 0.62);
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --chassis: #cfcfc9;
+  --deck: #e2e2dc;
+  --raised: #f3f3ef;
+  --hover: #fbfbf8;
+  --pressed: #bdbdb5;
+  --line: #c3c3bc;
+  --line-2: #9d9d95;
+  --rim: #73736c;
+  --ink: #1a1b1d;
+  --ink-2: #3b3c3f;
+  --ink-3: #505153;
+  --key: #1a1b1d;
+  --key-hover: #000000;
+  --key-ink: #f4f2ec;
+  --good: #1f7a3f;
+  --warn: #744500;
+  --bad: #a02117;
+  --focus: #17181a;
+  --edge: inset 0 1px 0 rgb(255 255 255 / 0.75);
+  --float: 0 0 0 1px rgb(0 0 0 / 0.1), 0 18px 50px -10px rgb(0 0 0 / 0.4);
+  --veil: rgb(60 60 56 / 0.45);
+}

@@ -1,0 +1,20 @@
+name: An idea
+description: Something Soundsmith should do, or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do that you cannot do now?
+      description: For example "I want the same shot for every pistol, but quieter for one of them".
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+      description: Leave it empty if you only know the problem. That is useful too.
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
+      description: In Soundsmith, or with another tool.

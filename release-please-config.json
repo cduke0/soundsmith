@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "simple",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "draft": true,
+  "force-tag-creation": true,
+  "skip-changelog": true,
+  "pull-request-title-pattern": "chore: release ${version}",
+  "pull-request-header": "Merging this releases the version below: it gets its tag, and the Release workflow builds a draft release to look at and publish (docs/releasing.md). What players read about it is in CHANGELOG.md. It is written by hand, under `## Next` on main.",
+  "changelog-sections": [
+    { "type": "feat", "section": "New" },
+    { "type": "fix", "section": "Fixed" },
+    { "type": "perf", "section": "Faster" },
+    { "type": "revert", "section": "Taken back" },
+    { "type": "refactor", "section": "Code", "hidden": true },
+    { "type": "docs", "section": "Documentation", "hidden": true },
+    { "type": "test", "section": "Tests", "hidden": true },
+    { "type": "build", "section": "Build", "hidden": true },
+    { "type": "ci", "section": "Workflows", "hidden": true },
+    { "type": "style", "section": "Style", "hidden": true },
+    { "type": "chore", "section": "Chores", "hidden": true }
+  ],
+  "packages": {
+    ".": {
+      "package-name": "soundsmith",
+      "extra-files": [
+        { "type": "toml", "path": "Cargo.toml", "jsonpath": "$.workspace.package.version" },
+        { "type": "toml", "path": "Cargo.lock", "jsonpath": "$.package[?(!@.source)].version" },
+        { "type": "json", "path": "app/ui/package.json", "jsonpath": "$.version" },
+        { "type": "json", "path": "app/ui/package-lock.json", "jsonpath": "$.version" },
+        { "type": "json", "path": "app/ui/package-lock.json", "jsonpath": "$.packages[''].version" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+version: 2
+
+# Once a month, all small updates together in one pull request. New major versions
+# are left alone, because those need a person. Fixes for security problems come
+# at once, whatever this says. "build" and "ci" in the title mean that they do not
+# start a release by themselves; they are in the next one.
+#
+# The lists of other people's software (THIRD-PARTY.md) are made again before a
+# release, see docs/releasing.md.
+
+updates:
+  - package-ecosystem: cargo
+    directory: /
+    schedule: { interval: monthly }
+    commit-message: { prefix: build, include: scope }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      crates:
+        update-types: [minor, patch]
+
+  - package-ecosystem: npm
+    directory: /app/ui
+    schedule: { interval: monthly }
+    commit-message: { prefix: build, include: scope }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      packages:
+        update-types: [minor, patch]
+
+  # Also changes the version that is written behind each commit.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+    commit-message: { prefix: ci, include: scope }
+    groups:
+      actions:
+        update-types: [minor, patch]

@@ -1,0 +1,389 @@
+{
+  "name": "Gun numbers",
+  "changes": [
+    {
+      "slot": "weapons_player/lmg_combat",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/lmg_mg_player",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/mgn_sml_am83_vera",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/mgn_sml_am83_verb",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/mgn_sml_sc__l",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/ptl_50cal",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/ptl_combat",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/ptl_pistol",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/ptl_px4",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/ptl_rubber",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/sht_bullpup",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/sht_pump",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/smg_micro",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/smg_smg",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/snp_heavy",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/snp_rifle",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/spl_grenade_player",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/spl_minigun_player",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/spl_prog_ar_player",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/spl_railgun",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/spl_rpg_player",
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/spl_tank_player",
+      "mute": true
+    },
+    {
+      "slot": "resident/weapons",
+      "mute": true
+    },
+    {
+      "slot": "resident/explosions",
+      "only": [
+        "0x08D1D037",
+        "0x0C13CF80",
+        "0x0D560342"
+      ],
+      "mute": true
+    },
+    {
+      "slot": "resident/collision",
+      "only": [
+        "0x0EC309A0",
+        "0x0EE03861",
+        "0x13E9D3EC",
+        "0x18406ED4",
+        "0x1C9FE55F"
+      ],
+      "mute": true
+    },
+    {
+      "slot": "weapons_player/ptl_px4",
+      "only": [
+        "0x138A0BBA"
+      ],
+      "sounds": [
+        "1.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/ptl_pistol",
+      "only": [
+        "0x108FBF4A"
+      ],
+      "sounds": [
+        "2.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/smg_micro",
+      "only": [
+        "0x0460EC9E",
+        "0x057CBF06",
+        "0x067B7ADD",
+        "0x09094848",
+        "0x090C63AA",
+        "0x114B56A1",
+        "0x1174C6BD",
+        "0x19A8C4E4",
+        "0x1B0423F0",
+        "0x1FF635BA"
+      ],
+      "sounds": [
+        "3.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/ptl_px4",
+      "only": [
+        "0x0A98ECBC"
+      ],
+      "sounds": [
+        "4.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/smg_smg",
+      "only": [
+        "0x02032920",
+        "0x0A09F24C",
+        "0x0CF712EA",
+        "0x0F09FBA8",
+        "0x16DD937B",
+        "0x16EF0EA5",
+        "0x1D37DB35"
+      ],
+      "sounds": [
+        "5.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/mgn_sml_am83_verb",
+      "only": [
+        "0x047845A3",
+        "0x086B80CC",
+        "0x102D42EB",
+        "0x19582CA4"
+      ],
+      "sounds": [
+        "6.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/mgn_sml_am83_vera",
+      "only": [
+        "0x0812B71B",
+        "0x090D8901",
+        "0x0F8FAD6C",
+        "0x14FA0CD2",
+        "0x193840BB",
+        "0x1CBA3715"
+      ],
+      "sounds": [
+        "7.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/mgn_sml_sc__l",
+      "only": [
+        "0x065EDD0F",
+        "0x0E70821D",
+        "0x0FA1E3FC",
+        "0x173AF234"
+      ],
+      "sounds": [
+        "8.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/sht_bullpup",
+      "only": [
+        "0x0F0651DA"
+      ],
+      "sounds": [
+        "9.wav"
+      ]
+    },
+    {
+      "slot": "resident/weapons",
+      "only": [
+        "0x0A5B5103"
+      ],
+      "sounds": [
+        "10.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/mgn_sml_am83_verb",
+      "only": [
+        "0x109D5009",
+        "0x1D2CE7E9"
+      ],
+      "sounds": [
+        "11.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/lmg_combat",
+      "only": [
+        "0x0264EEFC",
+        "0x1214FA44",
+        "0x14EEC8C9",
+        "0x1AC580B3"
+      ],
+      "sounds": [
+        "12.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/lmg_mg_player",
+      "only": [
+        "0x0A6FF46B",
+        "0x1038F650"
+      ],
+      "sounds": [
+        "13.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/ptl_combat",
+      "only": [
+        "0x160DAA81"
+      ],
+      "sounds": [
+        "14.wav"
+      ]
+    },
+    {
+      "slot": "resident/weapons",
+      "only": [
+        "0x154B6181"
+      ],
+      "sounds": [
+        "15.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/ptl_50cal",
+      "only": [
+        "0x0AE503E5"
+      ],
+      "sounds": [
+        "16.wav"
+      ]
+    },
+    {
+      "slot": "resident/weapons",
+      "only": [
+        "0x1178999F"
+      ],
+      "sounds": [
+        "17.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/sht_pump",
+      "only": [
+        "0x13AE3E6A"
+      ],
+      "sounds": [
+        "18.wav"
+      ]
+    },
+    {
+      "slot": "resident/weapons",
+      "only": [
+        "0x01A0123B",
+        "0x0672DBE0",
+        "0x0B342566",
+        "0x14AD124C",
+        "0x18D780AD"
+      ],
+      "sounds": [
+        "19.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/sht_pump",
+      "only": [
+        "0x12ED9155"
+      ],
+      "sounds": [
+        "20.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/snp_heavy",
+      "only": [
+        "0x03392BEC"
+      ],
+      "sounds": [
+        "21.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/snp_rifle",
+      "only": [
+        "0x01BE5440",
+        "0x1DA38C08"
+      ],
+      "sounds": [
+        "22.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/spl_tank_player",
+      "only": [
+        "0x1091AE78",
+        "0x18187D88"
+      ],
+      "sounds": [
+        "23.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/spl_grenade_player",
+      "only": [
+        "0x15F049C7"
+      ],
+      "sounds": [
+        "24.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/spl_rpg_player",
+      "only": [
+        "0x0E72D077",
+        "0x19CEA72F"
+      ],
+      "sounds": [
+        "25.wav"
+      ]
+    },
+    {
+      "slot": "weapons_player/spl_railgun",
+      "only": [
+        "0x1E4C73C6"
+      ],
+      "sounds": [
+        "26.wav"
+      ]
+    }
+  ]
+}
